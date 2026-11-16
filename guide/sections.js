@@ -202,7 +202,7 @@ window.GUIDE_SECTIONS = {
         tags: ['Technical'],
         body: 'Send a constant stream of chain garbage so your opponent always stays topped out, and always at risk of losing. When they are low stack, large chains (x5 and up) take up more of their board and slow their counterattacks. When they are high stack and likely topped out, smaller chains give them less shake time to defend with. Don\'t chain so much that you run out of panels to clear garbage, or that you cut chains with no clear idea of where to solve next.',
         signs: [
-          'your opponent spends too long not topped out',
+          'your opponent spends too much time not topped out',
           'struggling to send smaller chains when your opponent is already topped out',
           'struggling to send larger chains when your opponent is not topped out',
           'when your opponent is not topped out, struggling to land larger chains before they can raise their stack again',
@@ -517,7 +517,7 @@ window.GUIDE_SECTIONS = {
           'While you practice all of the above, cut down the time you spend idle when you could be doing something else on your board. For example, while a chain is clearing, solve for an extension to it or set up a solve somewhere else, instead of waiting for the chain to finish.',
           'If you rely on inserts and other frame tricks, you will have even less time to wait at Level 10 than at Level 8 or Level 5, and less time to find and carry out your next solve. Where you can, skip techniques that make you wait and spend that time preparing or carrying out solves elsewhere. It widens your vision and awareness, and makes you far more likely to find other places on the board to solve.',
           'Level 10 gives you only one frame of health (about 0.017 seconds), against 21 frames (0.35 seconds) at Level 8 and 51 frames (0.85 seconds) at Level 5, so being topped out without pre-stop, stop or shake time is far more likely to lose you the game. Expect to be topped out all the time, and be ready to keep stringing together clears, combos, chains and garbage clears so that single frame of health never runs out.',
-          'The sixth panel color makes unintended clears, and full board clears that are hard to read less likely, but it makes defending against garbage trickier: you can lock out outright, or find every solve ends in a lockout.'
+          'The sixth panel color makes unintended clears, and full board clears that are hard to read less likely, but it makes defending against garbage trickier: if you fail to maintain a sufficient stack of well-organized panels, you can lock out outright, or find yourself in situations in which every solve ends in a lockout.'
         ],
         signs: [
           {
@@ -639,7 +639,7 @@ window.GUIDE_SECTIONS = {
         kind: 'Capstone',
         tags: ['Conceptual'],
         body: [
-          'By now you should avoid the basic pitfalls, such as clearing through the middle of your stack and leaving two towers, or burning your stack all the way into a lockout. Sharp vision, pattern recognition and reaction speed matter enormously for solves that need extra preparation: at its simplest, avoiding clear walls and other unintended matches; at its most complicated, preparing future solves that depend on the current one going a particular way. Solving more efficiently leaves you clearer follow-ups, whether or not things go to plan, so you are less likely to get caught in a scramble or out of position with no solve in sight. When a situation calls for a particular combo or chain, solve in a way that doesn\'t get in the way of your plan.',
+          'By now you should avoid the basic pitfalls, such as clearing through the middle of your stack and leaving two towers, or burning your stack all the way into a lockout. Sharp vision, pattern recognition and reaction speed matter enormously for solves that need extra preparation: at its simplest, avoiding clear walls and other unintended matches; at its most complicated, preparing future solves that depend on the current one going a particular way. Solving more efficiently leaves you clearer follow-ups, whether or not things go to plan, so you are less likely to get caught in a scramble or out of position with no solve in sight. When a situation calls for a particular combo or chain, solve in a manner that doesn\'t jeopardize your initial plan.',
           'A common example is a board explosion from combo garbage: several matches go off across the board, so panels fall different distances in each column. Quickly scan your board for areas you can reliably solve in time, provided you can handle what comes right after the explosion, and commit to a route you can comfortably follow.'
         ],
         signs: [
@@ -661,7 +661,7 @@ window.GUIDE_SECTIONS = {
         kind: 'Capstone',
         tags: ['Conceptual'],
         body: [
-          'Practice sending the garbage you want with what your board gives you. As long as scrambles or other dangerous boards don\'t get in the way, send the garbage you mean to, ideally whatever threatens your opponent most. Strong pattern recognition and excellent solve routing let you send what you want, when you want and how you want, more often than not.',
+          'Practice sending the garbage you want with what your board gives you. As long as scrambles or other dangerous boards don\'t get in the way, send the garbage you mean to, ideally whatever threatens your opponent most. Strong pattern recognition and excellent solve routing let you send what you want, when you want, and how you want, more often than not.',
           'By now you can take advantage of the order the game drops garbage in (see <a href="#play-garbage-order">Garbage Order</a>). Watch what has been sent and what is still to fall, and adjust your attacks to catch your opponent off guard. For example:',
           [
             'when your opponent expects larger chain garbage to fall, send x2 chains: garbage from x2 chains does not fall while your opponent clears panels or garbage, holding back any larger chain garbage queued behind it',
