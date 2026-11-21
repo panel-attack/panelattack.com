@@ -159,7 +159,7 @@
             "Row": 1
           },
           "Solution": "A30Q1",
-          "Help Description": "The blues drop the red onto the reds for an x2, and the green onto the greens for an x3."
+          "Help Description": "The blues drop the red onto the reds for a x2, and the green onto the greens for a x3."
         }
       ]
     },
@@ -242,7 +242,7 @@
             "Row": 1
           },
           "Solution": "",
-          "Help Description": "An x2 sends one row of garbage, an x3 two rows and an x4 three."
+          "Help Description": "A x2 sends one row of garbage, a x3 two rows and a x4 three."
         }
       ]
     },
@@ -283,7 +283,7 @@
             "Row": 1
           },
           "Solution": "A30Q1",
-          "Help Description": "An x7 keeps the board clearing, and an x3's two rows fall onto the grey tower mid-chain."
+          "Help Description": "A x7 keeps the board clearing, and a x3's two rows fall onto the grey tower mid-chain."
         }
       ]
     },
@@ -303,7 +303,7 @@
             "Row": 1
           },
           "Solution": "A30Q1",
-          "Help Description": "An x7 keeps the board clearing; an x2's row and a +4 wait until it ends, then fall, the x2 first."
+          "Help Description": "A x7 keeps the board clearing; a x2's row and a +4 wait until it ends, then fall, the x2 first."
         }
       ]
     },

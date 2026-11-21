@@ -248,6 +248,14 @@
     function renderGuide(sections) {
       const nav = [], content = [];
       Object.entries(sections).forEach(([sectionId, section]) => {
+        if (section.url) {
+          nav.push(`<div class="guide-nav-section">
+            <a class="section-nav-item" href="${section.url}">
+              <span class="section-nav-title">${navIcon(sectionId, section)}<strong>${section.title}</strong></span>
+            </a>
+          </div>`);
+          return;
+        }
         const tierLinks = [], tierCards = [];
         Object.entries(section.tiers).forEach(([tierName, tier]) => {
           const tierId = slug(`${sectionId}-${tierName}`);

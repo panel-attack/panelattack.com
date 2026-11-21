@@ -343,7 +343,7 @@
     },
     {
       "Set Name": "clearing-garbage",
-      "Description": "Defence Basics: Clearing Garbage",
+      "Description": "Defense Basics: Clearing Garbage",
       "Puzzles": [
         {
           "Puzzle Type": "moves",
@@ -364,7 +364,7 @@
     },
     {
       "Set Name": "clearing-garbage-chain",
-      "Description": "Defence Basics: Garbage Chain",
+      "Description": "Defense Basics: Garbage Chain",
       "Puzzles": [
         {
           "Puzzle Type": "moves",
@@ -385,7 +385,7 @@
     },
     {
       "Set Name": "topped-out",
-      "Description": "Defence Basics: Topped Out",
+      "Description": "Defense Basics: Topped Out",
       "Puzzles": [
         {
           "Puzzle Type": "clear",
@@ -407,7 +407,7 @@
     },
     {
       "Set Name": "backup-combo",
-      "Description": "Defence Basics: Backup Combo",
+      "Description": "Defense Basics: Backup Combo",
       "Puzzles": [
         {
           "Puzzle Type": "moves",
@@ -427,7 +427,7 @@
     },
     {
       "Set Name": "raise-for-panels",
-      "Description": "Defence Basics: Raise for Panels",
+      "Description": "Defense Basics: Raise for Panels",
       "Puzzles": [
         {
           "Puzzle Type": "clear",
@@ -448,7 +448,7 @@
     },
     {
       "Set Name": "risky-garbage-chain",
-      "Description": "Defence Basics: Risky Garbage Chain",
+      "Description": "Defense Basics: Risky Garbage Chain",
       "Puzzles": [
         {
           "Puzzle Type": "moves",
@@ -512,7 +512,7 @@
     },
     {
       "Set Name": "high-stack",
-      "Description": "High Stack Defence: High Stack",
+      "Description": "High Stack Defense: High Stack",
       "Puzzles": [
         {
           "Puzzle Type": "clear",
@@ -729,7 +729,7 @@
             "Row": 1
           },
           "Solution": "A30Q1A9I1A9I1A9I1A9C1A69Q1",
-          "Help Description": "Three yellows clear the lower garbage, the red in the tier above falls one space, and one swap timed to catch it lines up three reds against the next layer as an x3."
+          "Help Description": "Three yellows clear the lower garbage, the red in the tier above falls one space, and one swap timed to catch it lines up three reds against the next layer as a x3."
         }
       ]
     }

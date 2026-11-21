@@ -439,7 +439,7 @@ window.HOW_TO_PLAY = {
         {
           "id": "chain-garbage",
           "title": "Chain Garbage",
-          "body": "A chain sends a block as wide as the board, one row thicker for each link: an x2 sends one row, an x3 two rows, an x4 three.",
+          "body": "A chain sends a block as wide as the board, one row thicker for each link: a x2 sends one row, a x3 two rows, a x4 three.",
           "clip": {
             "steps": [],
             "attacks": {
@@ -533,7 +533,7 @@ window.HOW_TO_PLAY = {
                     "Larger chain garbage two or more rows thick (from x3 chains or larger) falls even while you have panels clearing, falling or being swapped."
                   ]
                 },
-                "Combo garbage next, narrowest first. It waits similar to x2 chain garbage (only falling when no panels are clearing, falling or being swapped, but unlike x2 chain garbage, combo garbage does not hold back chain garbage), so you can hold it back by keeping matches going.",
+                "Combo garbage next, narrowest first. It waits like x2 chain garbage (only falling when no panels are clearing, falling or being swapped, but unlike x2 chain garbage, combo garbage does not hold back chain garbage), so you can hold it back by keeping matches going.",
                 "Shock garbage always goes to the back of the garbage queue, waiting the same way as x2 chain garbage and combo garbage (only falling when no panels are clearing, falling or being swapped, but unlike x2 chain garbage, shock garbage does not hold back chain garbage)."
               ]
             }
@@ -542,7 +542,7 @@ window.HOW_TO_PLAY = {
         {
           "id": "large-chains-while-clearing",
           "title": "Large Chains While Clearing",
-          "body": "When there is no garbage queued from x2 chains, chain garbage two or more rows thick falls even while your panels are clearing. In the clip, a garbage block from an x3 chain lands while the chain on the board continues to grow.",
+          "body": "When there is no garbage queued from x2 chains, chain garbage two or more rows thick falls even while your panels are clearing. In the clip, a garbage block from a x3 chain lands while the chain on the board continues to grow.",
           "clip": {
             "steps": [
               {
@@ -579,7 +579,7 @@ window.HOW_TO_PLAY = {
         {
           "id": "x2-and-combos-wait",
           "title": "x2 and Combos Wait",
-          "body": "An x2's one row and combo garbage wait until none of your panels are clearing, falling or being swapped. In the clip, an x2 and a +4 arrive during an x7 and fall only once it is over, the x2 first.",
+          "body": "A x2's one row and combo garbage wait until none of your panels are clearing, falling or being swapped. In the clip, a x2 and a +4 arrive during a x7 and fall only once it is over, the x2 first.",
           "clip": {
             "steps": [
               {

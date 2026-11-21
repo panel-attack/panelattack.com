@@ -36,7 +36,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "score-1000-in-time-attack",
       "name": null,
-      "text": "Score 1000 in time attack",
+      "text": "Score 1000 in Time Attack",
       "category": "Time Attack",
       "difficulty": "Beginner",
       "online": false
@@ -84,7 +84,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "get-a-non-provisional-rank-online",
       "name": null,
-      "text": "Get a non provisional rank online",
+      "text": "Get a non-provisional rank online",
       "category": "Online",
       "difficulty": "Beginner",
       "online": true
@@ -108,7 +108,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "win-a-first-to-five-ft5-set-against-a-copper-player",
       "name": null,
-      "text": "Win a first-to-five (FT5) set against a Copper player.",
+      "text": "Win a first-to-five (FT5) set against a Copper player",
       "category": "Online",
       "difficulty": "Beginner",
       "online": true
@@ -124,7 +124,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv5-10-gpm",
       "name": null,
-      "text": "Time Attack: Lv5: 10 gpm",
+      "text": "Time Attack: Lv5: 10 GPM",
       "category": "Time Attack",
       "difficulty": "Beginner",
       "online": false
@@ -172,7 +172,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "score-5000-in-time-attack",
       "name": null,
-      "text": "Score 5000 in time attack",
+      "text": "Score 5000 in Time Attack",
       "category": "Time Attack",
       "difficulty": "Novice",
       "online": false
@@ -308,7 +308,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "win-a-first-to-five-ft5-set-against-a-bronze-player",
       "name": null,
-      "text": "Win a first-to-five (FT5) set against a Bronze player.",
+      "text": "Win a first-to-five (FT5) set against a Bronze player",
       "category": "Online",
       "difficulty": "Novice",
       "online": true
@@ -348,7 +348,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv5-12-gpm",
       "name": null,
-      "text": "Time Attack: Lv5: 12 gpm",
+      "text": "Time Attack: Lv5: 12 GPM",
       "category": "Time Attack",
       "difficulty": "Novice",
       "online": false
@@ -356,7 +356,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv5-14-gpm",
       "name": null,
-      "text": "Time Attack: Lv5: 14 gpm",
+      "text": "Time Attack: Lv5: 14 GPM",
       "category": "Time Attack",
       "difficulty": "Novice",
       "online": false
@@ -428,7 +428,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "perform-1-combos-in-a-chain",
       "name": null,
-      "text": "Perform 1 combos in a chain",
+      "text": "Perform 1 combo in a chain",
       "category": "Combo Chains",
       "difficulty": "Intermediate",
       "online": false
@@ -644,7 +644,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "win-a-first-to-five-ft5-set-against-a-silver-player",
       "name": null,
-      "text": "Win a first-to-five (FT5) set against a Silver player.",
+      "text": "Win a first-to-five (FT5) set against a Silver player",
       "category": "Online",
       "difficulty": "Intermediate",
       "online": true
@@ -716,7 +716,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv8-16-gpm",
       "name": null,
-      "text": "Time Attack: Lv8: 16 gpm",
+      "text": "Time Attack: Lv8: 16 GPM",
       "category": "Time Attack",
       "difficulty": "Intermediate",
       "online": false
@@ -724,7 +724,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv8-18-gpm",
       "name": null,
-      "text": "Time Attack: Lv8: 18 gpm",
+      "text": "Time Attack: Lv8: 18 GPM",
       "category": "Time Attack",
       "difficulty": "Intermediate",
       "online": false
@@ -764,7 +764,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "clear-garbage-using-panels-on-the-2nd-tier",
       "name": null,
-      "text": "Clear garbage using panels on the 2nd tier",
+      "text": "Clear garbage using panels on the second tier",
       "category": "Tiers",
       "difficulty": "Advanced",
       "online": false
@@ -788,7 +788,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "clear-garbage-using-panels-on-the-3rd-tier",
       "name": null,
-      "text": "Clear garbage using panels on the 3rd tier",
+      "text": "Clear garbage using panels on the third tier",
       "category": "Tiers",
       "difficulty": "Advanced",
       "online": false
@@ -836,7 +836,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "win-a-first-to-five-ft5-set-against-a-gold-player",
       "name": null,
-      "text": "Win a first-to-five (FT5) set against a Gold player.",
+      "text": "Win a first-to-five (FT5) set against a Gold player",
       "category": "Online",
       "difficulty": "Advanced",
       "online": true
@@ -892,7 +892,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "win-a-first-to-five-ft5-set-against-a-platinum-player",
       "name": null,
-      "text": "Win a first-to-five (FT5) set against a Platinum player.",
+      "text": "Win a first-to-five (FT5) set against a Platinum player",
       "category": "Online",
       "difficulty": "Advanced",
       "online": true
@@ -924,7 +924,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "score-10000-in-time-attack",
       "name": null,
-      "text": "Score 10000 in time attack",
+      "text": "Score 10000 in Time Attack",
       "category": "Time Attack",
       "difficulty": "Advanced",
       "online": false
@@ -932,7 +932,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv10-20-gpm",
       "name": null,
-      "text": "Time Attack: Lv10: 20 gpm",
+      "text": "Time Attack: Lv10: 20 GPM",
       "category": "Time Attack",
       "difficulty": "Advanced",
       "online": false
@@ -972,7 +972,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv10-22-gpm",
       "name": null,
-      "text": "Time Attack: Lv10: 22 gpm",
+      "text": "Time Attack: Lv10: 22 GPM",
       "category": "Time Attack",
       "difficulty": "Advanced",
       "online": false
@@ -980,7 +980,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "combo-attack",
       "name": "Combo Attack",
-      "text": "Time Attack, Lv10: In 2 minutes, perform 30 instances of 4+ combos (any size counts as one).",
+      "text": "Time Attack, Lv10: In 2 minutes, perform 30 combos of +4 or bigger (any size counts as one).",
       "category": "Special Missions",
       "difficulty": "Advanced",
       "online": false
@@ -1004,7 +1004,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "easy-add-six",
       "name": "Easy Add Six",
-      "text": "Training 6×12, Lv8: Make a 6-combo 10 times before clearing ×12 garbage.",
+      "text": "Training 6×12, Lv8: Make a +6 combo 10 times before clearing ×12 garbage.",
       "category": "Special Missions",
       "difficulty": "Advanced",
       "online": false
@@ -1012,7 +1012,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "don-t-need-seven",
       "name": "Don’t Need Seven",
-      "text": "Time Attack, Lv10: In 2 minutes, send 45 lines; if you use a 7 combo or 11 or more combo the mission fails",
+      "text": "Time Attack, Lv10: In 2 minutes, send 45 lines; if you use a +7 combo or a +11 or bigger combo, the mission fails.",
       "category": "Special Missions",
       "difficulty": "Advanced",
       "online": false
@@ -1020,7 +1020,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "two-lines-attack",
       "name": "Two Lines Attack",
-      "text": "Time Attack, Lv10: In 2 minutes, perform 12 instances of 8+ combos.",
+      "text": "Time Attack, Lv10: In 2 minutes, perform 12 combos of +8 or bigger.",
       "category": "Special Missions",
       "difficulty": "Advanced",
       "online": false
@@ -1028,7 +1028,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv10-24-gpm",
       "name": null,
-      "text": "Time Attack: Lv10: 24 gpm",
+      "text": "Time Attack: Lv10: 24 GPM",
       "category": "Time Attack",
       "difficulty": "Advanced",
       "online": false
@@ -1036,7 +1036,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv10-26-gpm",
       "name": null,
-      "text": "Time Attack: Lv10: 26 gpm",
+      "text": "Time Attack: Lv10: 26 GPM",
       "category": "Time Attack",
       "difficulty": "Advanced",
       "online": false
@@ -1068,7 +1068,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "chain-control",
       "name": "Chain Control",
-      "text": "Endless, Lv10: perform 100+ x3 chains in 10 minutes. Smaller and bigger chains do not count",
+      "text": "Endless, Lv10: Perform 100+ x3 chains in 10 minutes. Smaller and bigger chains do not count.",
       "category": "Special Missions",
       "difficulty": "Advanced",
       "online": false
@@ -1076,7 +1076,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "forbidden-tech",
       "name": "Forbidden Tech",
-      "text": "Beat Whirlwhind challenge mode without using any inserts (even if it doesn't result in a match)",
+      "text": "Beat Whirlwind Challenge Mode without using any inserts (even if it doesn't result in a match)",
       "category": "Special Missions",
       "difficulty": "Advanced",
       "online": false
@@ -1084,7 +1084,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "work-smarter-not-harder",
       "name": "Work smarter, not harder",
-      "text": "Survive at least 1:30 in training factory on level 10 with a final APM under 300",
+      "text": "Survive at least 1:30 in factory training on level 10 with a final APM under 300",
       "category": "Special Missions",
       "difficulty": "Advanced",
       "online": false
@@ -1116,7 +1116,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "win-a-first-to-five-ft5-set-against-a-diamond-player",
       "name": null,
-      "text": "Win a first-to-five (FT5) set against a Diamond player.",
+      "text": "Win a first-to-five (FT5) set against a Diamond player",
       "category": "Online",
       "difficulty": "Expert",
       "online": true
@@ -1148,7 +1148,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "win-a-first-to-five-ft5-set-against-a-master-player",
       "name": null,
-      "text": "Win a first-to-five (FT5) set against a Master player.",
+      "text": "Win a first-to-five (FT5) set against a Master player",
       "category": "Online",
       "difficulty": "Expert",
       "online": true
@@ -1164,7 +1164,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv10-28-gpm",
       "name": null,
-      "text": "Time Attack: Lv10: 28 gpm",
+      "text": "Time Attack: Lv10: 28 GPM",
       "category": "Time Attack",
       "difficulty": "Expert",
       "online": false
@@ -1172,7 +1172,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv10-30-gpm",
       "name": null,
-      "text": "Time Attack: Lv10: 30 gpm",
+      "text": "Time Attack: Lv10: 30 GPM",
       "category": "Time Attack",
       "difficulty": "Expert",
       "online": false
@@ -1180,7 +1180,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "score-30000-in-time-attack",
       "name": null,
-      "text": "Score 30000 in time attack",
+      "text": "Score 30000 in Time Attack",
       "category": "Time Attack",
       "difficulty": "Expert",
       "online": false
@@ -1188,7 +1188,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "score-50000-in-time-attack",
       "name": null,
-      "text": "Score 50000 in time attack",
+      "text": "Score 50000 in Time Attack",
       "category": "Time Attack",
       "difficulty": "Expert",
       "online": false
@@ -1196,7 +1196,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv10-32-gpm",
       "name": null,
-      "text": "Time Attack: Lv10: 32 gpm",
+      "text": "Time Attack: Lv10: 32 GPM",
       "category": "Time Attack",
       "difficulty": "Expert",
       "online": false
@@ -1204,7 +1204,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "time-attack-lv10-34-gpm",
       "name": null,
-      "text": "Time Attack: Lv10: 34 gpm",
+      "text": "Time Attack: Lv10: 34 GPM",
       "category": "Time Attack",
       "difficulty": "Expert",
       "online": false
@@ -1212,7 +1212,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "win-a-first-to-five-ft5-set-against-a-grandmaster-player",
       "name": null,
-      "text": "Win a first-to-five (FT5) set against a Grandmaster player.",
+      "text": "Win a first-to-five (FT5) set against a Grandmaster player",
       "category": "Online",
       "difficulty": "Expert",
       "online": true
@@ -1244,7 +1244,7 @@ window.ACHIEVEMENTS = {
     {
       "id": "achieve-grand-master-rank",
       "name": null,
-      "text": "Achieve Grand Master Rank",
+      "text": "Achieve Grandmaster Rank",
       "category": "Online",
       "difficulty": "Expert",
       "online": true

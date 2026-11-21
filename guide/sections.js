@@ -25,13 +25,13 @@ window.GUIDE_SECTIONS = {
       'basic insert chain patterns',
       'garbage clears',
       'garbage chains',
-      'garbage layer transitioning (with buffering clears at minimum)'
+      'garbage layer transitioning (with buffer clears at minimum)'
     ],
     lessons: [
       {
         "name": "Your First Combos",
         "paragraphs": [
-          "Combos are where offence starts. Look for one color in three rows next to each other. Don't match them yet: look for a fourth or fifth panel of that color nearby and bring it in first, then make the last swap.",
+          "Combos are where offense starts. Look for one color in three rows next to each other. Don't match them yet: look for a fourth or fifth panel of that color nearby and bring it in first, then make the last swap.",
           "Keep the trigger, the final swap that sets off the combo, near the middle. If it sits at an end, the other panels match early without it."
         ],
         "listTitle": "Common combo shapes:",
@@ -47,7 +47,7 @@ window.GUIDE_SECTIONS = {
         "name": "Your First Chains",
         "paragraphs": [
           "Chains are about thinking one step ahead. Before you make a match, look at what will fall when it disappears and where it will land.",
-          "Find a panel sitting on top of a match you are about to make. Look for two more of its color near where it will land, and line them up first. When the match clears, the panel falls into the other two: an x2.",
+          "Find a panel sitting on top of a match you are about to make. Look for two more of its color near where it will land, and line them up first. When the match clears, the panel falls into the other two: a x2.",
           "It doesn't have to stop there. Look at what falls after the second match, and set up a third.",
           "If x2 and x3 are the most you can manage, that's fine. Chaining takes practice to become muscle memory, and x2 and x3 chains are plenty at this level."
         ]
@@ -55,7 +55,7 @@ window.GUIDE_SECTIONS = {
       {
         "name": "Set and Forget Chain Patterns",
         "paragraphs": [
-          "These patterns need no swapping once they start: set them up, make the first match and let them play out. Combine or repeat them to build longer chains. Learn all four and go for an x5."
+          "These patterns need no swapping once they start: set them up, make the first match and let them play out. Combine or repeat them to build longer chains. Learn all four and go for a x5."
         ],
         "list": [
           "Double Horizontal: two panels of one color beside a horizontal match, in its row or the row above, and a third of that color in the other of those rows, over the match. When the match clears, the three line up into a second horizontal match.",
@@ -70,7 +70,7 @@ window.GUIDE_SECTIONS = {
         name: 'Maintaining stack supply',
         kind: 'Cornerstone',
         tags: ['Conceptual', 'Technical'],
-        body: 'Raise your stack to gain more panels whenever you have room to do so. Take caution such that you do not accidentally top yourself out from below, or raise so much such that you end up topped with a small amount of new garbage overhead. In 1P modes where no garbage is sent to you, that means raising often, only stopping to clear parts of your stack with combos, chains, etc.',
+        body: 'Raise your stack to gain more panels whenever you have room to do so. Take caution such that you do not accidentally top yourself out from below, or raise so much that you end up topped out with a small amount of new garbage overhead. In 1P modes where no garbage is sent to you, that means raising often, only stopping to clear parts of your stack with combos, chains, etc.',
         signs: [
           'You overburn panels, run out of possible matches and lock out',
           'You stay low stack, possibly with stretches of time where there are no possible matches, yet there\'s plenty of space to raise several rows'
@@ -126,7 +126,7 @@ window.GUIDE_SECTIONS = {
       'basic insert chain patterns, without relying on them too much',
       'garbage clears',
       'garbage chains',
-      'garbage layer transitioning: transition clears and shoguns as well as buffering clears, which all help your stack management (below)'
+      'garbage layer transitioning: transition clears and shoguns as well as buffer clears, which all help your stack management (below)'
     ],
     alsoPracticeTitle: 'Keep practicing:',
     alsoPractice: [
@@ -137,7 +137,7 @@ window.GUIDE_SECTIONS = {
     ],
     lessons: [
       {
-        "name": "Defence Basics",
+        "name": "Defense Basics",
         "paragraphs": [
           "If you struggle to clear garbage, flatten any towers or loose panels between the bulk of your stack and the garbage. Then look in the three rows under the garbage for a color you can match against it.",
           "Line up matches under the panels the garbage turns into, so they chain when they land. These garbage chains clear garbage fast and send an attack back at the same time, and they are easiest on large blocks, which take a long time to convert.",
@@ -148,7 +148,7 @@ window.GUIDE_SECTIONS = {
         "listTitle": "Tips and exercises:",
         "list": [
           "When you are topped out, combos and chains give more stop time.",
-          "In 1P vs yourself, raise your stack high before or after your first attacks. It plays like being topped out in a match, and it doubles as high stack defence practice.",
+          "In 1P vs yourself, raise your stack high before or after your first attacks. It plays like being topped out in a match, and it doubles as high stack defense practice.",
           "Play opponents about one rank above you. They will find your weaknesses while still giving you a chance.",
           "Not sure what to work on? Ask your opponents or the community to look at your games.",
           "Watch how higher ranked players defend, live or in replays and videos.",
@@ -171,7 +171,7 @@ window.GUIDE_SECTIONS = {
           ]
         ],
         signs: [
-          'poor use of the starting panels: burning much of your stack while sending few lines of garbage, or unintended clears breaking up a chain or a combo set-up',
+          'poor use of the starting panels: burning much of your stack while sending few lines of garbage, or unintended clears breaking up a chain or a combo setup',
           'no garbage clear ready when your opponent\'s attacks land',
           {
             text: 'if you skip raising at the start to attack sooner:',
@@ -255,7 +255,7 @@ window.GUIDE_SECTIONS = {
       'nonlocal chain links (extensions from shoguns)',
       'garbage clears',
       'garbage chains',
-      'garbage layer transitioning: transition clears and shoguns as well as buffering clears, which all help your stack management'
+      'garbage layer transitioning: transition clears and shoguns as well as buffer clears, which all help your stack management'
     ],
     alsoPracticeTitle: 'Keep practicing:',
     alsoPractice: [
@@ -332,7 +332,7 @@ window.GUIDE_SECTIONS = {
         name: 'Combo offense',
         kind: 'Cornerstone',
         tags: ['Technical'],
-        body: 'Send combo garbage to go with your chain offense. Chain garbage keeps your opponent under constant threat of being topped out. Adding combo garbage makes the tiers of panels between their garbage layers more complex once they clear, so more of their 2nd tier and higher clears touch only one garbage layer instead of two. Combo garbage also gives much less shake time than chain garbage: if your opponent\'s board fills with combo garbage at the top, they are more likely to lose when caught unprepared to clear it.',
+        body: 'Send combo garbage to go with your chain offense. Chain garbage keeps your opponent under constant threat of being topped out. Adding combo garbage makes the tiers of panels between their garbage layers more complex once they clear, so more of their second tier and higher clears touch only one garbage layer instead of two. Combo garbage also gives much less shake time than chain garbage: if your opponent\'s board fills with combo garbage at the top, they are more likely to lose when caught unprepared to clear it.',
         signs: [
           {
             text: 'your opponent spends too long not topped out, which might mean:',
@@ -426,7 +426,7 @@ window.GUIDE_SECTIONS = {
       'nonlocal chain links: links like a shogun\'s or an <a href="puzzles/missions/novice/earthquake-chains.html">earthquake</a>\'s that can appear anywhere on the board, not only across a garbage layer',
       'garbage clears',
       'garbage chains',
-      'garbage layer transitioning: transition clears and shoguns as well as buffering clears, which all help your stack management',
+      'garbage layer transitioning: transition clears and shoguns as well as buffer clears, which all help your stack management',
       '"pocket" combo and chain setups, at least in the bottom corners or another spot you can use every time'
     ],
     alsoPracticeTitle: 'Keep practicing:',
@@ -447,9 +447,9 @@ window.GUIDE_SECTIONS = {
     ],
     lessons: [
       {
-        "name": "High Stack Defence",
+        "name": "High Stack Defense",
         "paragraphs": [
-          "Raise your stack very high before your opponent's opening attack lands, after a small opening attack of your own or by leaving yourself the time. With that many panels, garbage clears quickly, you can make the most of shake time, and you can come back from a weak opener.",
+          "Raise your stack very high before your opponent's opening attack lands, after a small opening attack of your own or by leaving yourself the time. With that many panels, garbage <span class=\"no-glossary\">clears</span> quickly, you can make the most of shake time, and you can come back from a weak opener.",
           "The cost is that you will be topped out almost all the time, small attacks can punish you, and it takes practice. Once you learn it, it is well worth it; just watch how your opponent attacks so they can't punish it."
         ]
       },
@@ -517,7 +517,7 @@ window.GUIDE_SECTIONS = {
           'While you practice all of the above, cut down the time you spend idle when you could be doing something else on your board. For example, while a chain is clearing, solve for an extension to it or set up a solve somewhere else, instead of waiting for the chain to finish.',
           'If you rely on inserts and other frame tricks, you will have even less time to wait at Level 10 than at Level 8 or Level 5, and less time to find and carry out your next solve. Where you can, skip techniques that make you wait and spend that time preparing or carrying out solves elsewhere. It widens your vision and awareness, and makes you far more likely to find other places on the board to solve.',
           'Level 10 gives you only one frame of health (about 0.017 seconds), against 21 frames (0.35 seconds) at Level 8 and 51 frames (0.85 seconds) at Level 5, so being topped out without pre-stop, stop or shake time is far more likely to lose you the game. Expect to be topped out all the time, and be ready to keep stringing together clears, combos, chains and garbage clears so that single frame of health never runs out.',
-          'The sixth panel color makes unintended clears, and full board clears that are hard to read less likely, but it makes defending against garbage trickier: if you fail to maintain a sufficient stack of well-organized panels, you can lock out outright, or find yourself in situations in which every solve ends in a lockout.'
+          'The sixth panel color makes unintended clears and hard-to-read full board clears less likely, but it makes defending against garbage trickier: if you fail to maintain a sufficient stack of well-organized panels, you can lock out outright, or find yourself in situations in which every solve ends in a lockout.'
         ],
         signs: [
           {
@@ -566,7 +566,7 @@ window.GUIDE_SECTIONS = {
       'nonlocal chain links: links like a shogun\'s that can appear anywhere on the board, not only across a garbage layer',
       'garbage clears',
       'garbage chains',
-      'garbage layer transitioning: transition clears and shoguns as well as buffering clears, which all help your stack management',
+      'garbage layer transitioning: transition clears and shoguns as well as buffer clears, which all help your stack management',
       '"pocket" combo and chain setups, anywhere on the board',
       'offensive panel efficiency: as few +3 clears and as many combo chain links as you can',
       'defensive panel efficiency: when clearing garbage, as few +3 clears as you can (chain links aside), with each garbage clear touching as much garbage as it can'
@@ -595,9 +595,9 @@ window.GUIDE_SECTIONS = {
         "name": "Shoguns and Transition Clears",
         "paragraphs": [
           "Both set up a second tier of panels on top of the garbage, so moving on to the next layer goes smoothly.",
-          "A shogun (or tier chain) places a panel in the upper tier so that when the garbage clears, it falls onto the panels the garbage became and makes a chain. That guarantees stop time and extra offence when you can't rely on shake time or garbage chains.",
-          "A transition clear lines up two panels of one color in the upper tier over a third of that color, with an empty space beneath. When the garbage clears, the upper panel drops into place and clears the next layer quickly, whatever panels the garbage became.",
-          "With perfect timing you can catch the falling panel as it lands, so the transition clear counts as a chain. On level 10, if you are topped out with no stop time and miss that timing, you lose instantly; another match, or stop time, makes it safe."
+          "A shogun (or tier chain) places a panel in the upper tier so that when the garbage <span class=\"no-glossary\">clears</span>, it falls onto the panels the garbage became and makes a chain. That guarantees stop time and extra offense when you can't rely on shake time or garbage chains.",
+          "A transition clear lines up two panels of one color in the upper tier over a third of that color, with an empty space beneath. When the garbage <span class=\"no-glossary\">clears</span>, the upper panel drops into place and clears the next layer quickly, whatever panels the garbage became.",
+          "With perfect timing you can catch the falling panel as it lands, so the transition clear counts as a chain. On Level 10, if you are topped out with no stop time and miss that timing, you lose instantly; another match, or stop time, makes it safe."
         ]
       }
     ],
@@ -662,7 +662,7 @@ window.GUIDE_SECTIONS = {
         tags: ['Conceptual'],
         body: [
           'Practice sending the garbage you want with what your board gives you. As long as scrambles or other dangerous boards don\'t get in the way, send the garbage you mean to, ideally whatever threatens your opponent most. Strong pattern recognition and excellent solve routing let you send what you want, when you want, and how you want, more often than not.',
-          'By now you can take advantage of the order the game drops garbage in (see <a href="#play-garbage-order">Garbage Order</a>). Watch what has been sent and what is still to fall, and adjust your attacks to catch your opponent off guard. For example:',
+          'By now you can take advantage of the order the game drops garbage in (see <a href="#play-garbage-order">Garbage Order</a>). Watch what has been sent and what is still to fall, and adjust your attacks to <span class="no-glossary">catch</span> your opponent off guard. For example:',
           [
             'when your opponent expects larger chain garbage to fall, send x2 chains: garbage from x2 chains does not fall while your opponent clears panels or garbage, holding back any larger chain garbage queued behind it',
             'when your opponent is struggling under a combo storm and hoping for chain garbage to give them more shake time, keep hopping from clear to clear with combos only, or keep extending your current chain, while more combo garbage lands on their board',
@@ -681,18 +681,8 @@ window.GUIDE_SECTIONS = {
   }
 };
 
-// Closes the guide, after the glossary
+// Closes the sidebar, after the glossary: a link straight to its own pages
 window.PUZZLE_GUIDE = {
   title: 'Puzzle Guide',
-  theme: 'crystal-theme',
-  tiers: {
-    'Esme\'s Puzzle Guide': [
-      {
-        description: 'Every puzzle the game ships with, in the order the game gives them to you. Each one can play back its recorded solution at the speed it was set. Start with the classic sets; the sets for each skill level are linked from that level\'s section.',
-        links: [
-          { url: 'puzzles/index.html', text: 'Open the Puzzle Guide' }
-        ]
-      }
-    ]
-  }
+  url: 'puzzles/index.html'
 };

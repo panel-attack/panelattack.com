@@ -139,7 +139,7 @@
   color: #E8E8E8;
 }
 
-/* The overview page, with Esme beside her own introduction */
+/* The overview page, with Esme beside the counts */
 .puzzle-main header.overview {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 300px;
@@ -150,11 +150,6 @@
   border-radius: 12px;
   padding: 30px;
   margin-bottom: 24px;
-}
-
-.puzzle-main header.overview .lede {
-  font-size: 19px;
-  color: #FFF;
 }
 
 .puzzle-main header.overview p {
@@ -204,15 +199,8 @@
   outline: none;
 }
 
-.puzzle-main .sparkle {
-  font-family: 'Oswald', sans-serif;
-  font-size: 17px;
-  font-weight: 500;
-  color: #C0EEBF;
-}
-
-/* What Esme says before a set */
-.puzzle-main .esme {
+/* The game's description of a set */
+.puzzle-main .set-description {
   background: linear-gradient(135deg, rgba(83, 195, 173, 0.15), rgba(83, 195, 173, 0.05));
   border: 1px solid rgba(83, 195, 173, 0.5);
   border-left: 4px solid #53C3AD;
@@ -221,14 +209,9 @@
   margin: 0 0 22px;
 }
 
-.puzzle-main .esme p {
+.puzzle-main .set-description p {
   margin: 0;
   max-width: 72ch;
-}
-
-.puzzle-main .esme b {
-  color: #53C3AD;
-  font-weight: 700;
 }
 
 /* The boards. One puzzle per row, board on the left and everything said about it on the right,
@@ -365,11 +348,6 @@
   color: #E8E8E8;
   margin: 12px 0 0;
   max-width: 64ch;
-}
-
-.puzzle-main .note b {
-  color: #53C3AD;
-  font-weight: 700;
 }
 
 /* Moving between sets */

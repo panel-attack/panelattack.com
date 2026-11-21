@@ -502,7 +502,7 @@ window.GUIDE_LESSONS = {
       ]
     },
     {
-      "name": "Defence Basics",
+      "name": "Defense Basics",
       "steps": [
         {
           "id": "clearing-garbage",
@@ -786,7 +786,7 @@ window.GUIDE_LESSONS = {
       ]
     },
     {
-      "name": "High Stack Defence",
+      "name": "High Stack Defense",
       "steps": [
         {
           "id": "high-stack",
@@ -836,7 +836,7 @@ window.GUIDE_LESSONS = {
         {
           "id": "plus-7",
           "title": "A Two-Color +7",
-          "caption": "The fourth red isn't needed to make this combo. You could either...",
+          "caption": "The fourth red isn't needed to make this combo. You could...",
           "clip": {
             "steps": [
               {
@@ -1076,7 +1076,7 @@ window.GUIDE_LESSONS = {
         {
           "id": "shogun",
           "title": "Shogun",
-          "caption": "The cyan will be held up by the panel the garbage turns into beneath it, and chains when the garbage clears.",
+          "caption": "The cyan will be held up by the panel the garbage turns into beneath it, and chains when the garbage <span class=\"no-glossary\">clears</span>.",
           "clip": {
             "steps": [
               {
@@ -1100,7 +1100,7 @@ window.GUIDE_LESSONS = {
         {
           "id": "transition-clear",
           "title": "Transition Clear",
-          "caption": "When the garbage clears, the red falls one space. Swapped into place just as it lands, it clears the next layer as part of the chain, an x3, whatever panels the cleared garbage turned into.",
+          "caption": "When the garbage <span class=\"no-glossary\">clears</span>, the red falls one space. Swapped into place just as it lands, it clears the next layer as part of the chain, a x3, whatever panels the cleared garbage turned into.",
           "clip": {
             "steps": [
               {

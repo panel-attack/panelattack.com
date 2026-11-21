@@ -243,7 +243,7 @@ window.GLOSSARY = {
         {
           "id": "das",
           "title": "DAS",
-          "body": "\"Delayed Auto Shift\" — Rapidly moving your cursor across the board by holding down a movement key.",
+          "body": "\"Delayed Auto Shift\" - rapidly moving your cursor across the board by holding down a movement key.",
           "image": "images/glossary/das.mp4",
           "clip": {
             "steps": [
@@ -541,7 +541,7 @@ window.GLOSSARY = {
         {
           "id": "stealth",
           "title": "Stealth",
-          "body": "Swapping a piece over two spaces by quickly pressing both swap buttons while moving in the direction you want to swap the panel. Can be used to move a panel past a match, or extend the length of a catch (also called a stealth chain).",
+          "body": "Swapping a panel over two spaces by quickly pressing both swap buttons while moving in the direction you want to swap the panel. Can be used to move a panel past a match, or extend the length of a catch (also called a stealth chain).",
           "image": "images/glossary/stealth.mp4",
           "clip": {
             "steps": [
@@ -1116,7 +1116,7 @@ window.GLOSSARY = {
         {
           "id": "conserve",
           "title": "Conserve",
-          "body": "Using as few panels as possible to survive when your stack is low. Also called conserving.",
+          "body": "Using as few panels as possible to survive when your stack is low.",
           "clip": {
             "steps": [
               {
