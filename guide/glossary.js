@@ -112,7 +112,7 @@ window.GLOSSARY = {
         {
           "id": "stop-time",
           "title": "Stop Time",
-          "body": "The period of time after making a chain or combo when your panels stop rising. Larger chains and combos result in more stop time. You get less stop time on higher difficulty levels, and more if you are topped out. You cannot lose during stop time, even if you are topped out.",
+          "body": "The period of time after making a chain or combo when your panels stop rising. Larger chains and combos result in more stop time. You get less stop time on higher difficulty levels, and more if you are topped out. You cannot lose during stop time, even if you are topped out. A new chain or combo replaces what you have left only if it earns more. Stop time pauses going down while panels or garbage are popping, but swapping and falling panels don't prevent it from counting down.",
           "image": "images/glossary/stop-time.mp4",
           "clip": {
             "steps": [
@@ -141,7 +141,7 @@ window.GLOSSARY = {
         {
           "id": "pre-stop-time",
           "title": "Pre-Stop Time",
-          "body": "The time while panels or garbage are still popping from your matches. Your stack doesn't rise and your health doesn't drain until the last pop finishes, and only then does any stop time from a combo or chain start counting down.",
+          "body": "The time while panels or garbage are still popping from your matches. Your stack doesn't rise and your health doesn't drain until the last pop finishes, and only then does any stop time from a combo or chain start counting down. Pre-stop time ends when the last panel pops, not when the board is settled.",
           "clip": {
             "steps": [
               {
@@ -164,6 +164,16 @@ window.GLOSSARY = {
             351,
             414
           ]
+        },
+        {
+          "id": "rise-speed",
+          "title": "Rise Speed",
+          "body": "How fast your stack rises. In VS, each level starts at its own speed and speeds up every 15 seconds. In Endless and Time Attack, you pick the starting speed and it speeds up as you clear panels. A row takes about 16 seconds at the slowest speed and 2 seconds at the start of Level 10. The speed stops getting faster at Speed Lv 50, a little under 1 second per row, even though the number keeps going up to 99. The stack is held still by pre-stop, stop and shake time, and while any panels are swapping, popping, hovering or falling."
+        },
+        {
+          "id": "manual-raise",
+          "title": "Manual Raise",
+          "body": "Pressing raise to bring up a new row. One tap raises a whole row. Raising throws away any stop time you have left. It's ignored while the stack is held still. If you raise while topped out with nothing holding the stack, you lose."
         },
         {
           "id": "time-delay",

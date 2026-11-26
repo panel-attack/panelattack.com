@@ -200,7 +200,7 @@ window.HOW_TO_PLAY = {
         {
           "id": "raising",
           "title": "Raising",
-          "body": "The stack rises on its own. Hold a raise button to bring up new panels faster.",
+          "body": "The stack rises on its own, and it gets faster the longer you play. Tap raise to bring up a new row, but it throws away any stop time you have left.",
           "clip": {
             "steps": [
               {
